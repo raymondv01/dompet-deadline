@@ -1,0 +1,27 @@
+# Build Maven
+target/
+dist/
+dist-input/
+
+# Database pribadi: JANGAN diunggah (data keuangan Anda sendiri)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# IDE dan sistem operasi
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/
+.DS_Store
+Thumbs.db
+
+# Berkas bawaan Java
+*.class
+hs_err_pid*
