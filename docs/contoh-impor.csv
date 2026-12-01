@@ -1,0 +1,6 @@
+tanggal,kategori,jenis,jumlah,tugas_terkait,catatan
+2026-11-02,Uang Saku,Pemasukan,1500000,,Kiriman bulanan
+2026-11-03,Makan & Minum,Pengeluaran,25000,,Makan siang
+2026-11-04,Cetak & Fotokopi,Pengeluaran,45000,Laporan Praktikum Modul 3,"Cetak laporan, 60 halaman"
+2026-11-05,Langganan,Pengeluaran,54000,,Kategori baru dibuat otomatis saat impor
+2026-11-06,Transportasi,Pengeluaran,30000,,Ojek ke kampus

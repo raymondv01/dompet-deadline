@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Siapkan JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+
+      # Kode dikompilasi untuk Java 11 (maven.compiler.release=11) meskipun dibangun dengan JDK 17.
+      - name: Build dan jalankan unit test
+        run: mvn -B verify
