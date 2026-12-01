@@ -26,7 +26,6 @@ tiga tenggat terdekat, serta total biaya tugas yang masih aktif.
 |---|---|
 | ![Tugas](docs/screenshots/tugas.png) | ![Grafik](docs/screenshots/grafik.png) |
 
-![Demo](docs/demo.gif)
 
 ## Fitur
 
